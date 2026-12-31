@@ -1,0 +1,37 @@
+/*
+ * Tarjeta. En Gym la abre la regla fuerte y la foto va a sangre;
+ * en Pilates la foto queda adentro, con su propio redondeo y más aire.
+ */
+.ds-card {
+  container-type: inline-size;
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  border-top: var(--card-rule) solid var(--color-accent);
+  border-radius: var(--radius-card);
+  background: var(--color-surface);
+  color: var(--color-text);
+  overflow: hidden;
+}
+.ds-card__media { padding: var(--card-media-inset) var(--card-media-inset) 0; }
+.ds-card__media > .ds-media { border-radius: calc(var(--radius-card) - var(--card-media-inset)); }
+.ds-card__body { display: grid; flex: 1; gap: var(--space-3); justify-items: start; align-content: start; padding: var(--card-padding); }
+.ds-card__body > .ds-title { font-size: var(--title-3); }
+.ds-card__footer { margin-top: auto; padding: 0 var(--card-padding) var(--card-padding); }
+
+/* Bloque de servicio: presenta Gym o Pilates con foto, logo, bajada y acceso */
+.ds-service { container-type: inline-size; min-width: 0; }
+.ds-service__inner { display: grid; height: 100%; }
+.ds-service__body { display: grid; gap: var(--flow-space); justify-items: start; align-content: start; padding: var(--space-6) var(--layout-gutter) var(--space-7); }
+.ds-service__media { min-width: 0; }
+@container (min-width: 46rem) {
+  .ds-service__inner { grid-template-columns: 1fr 1fr; align-items: center; }
+  .ds-service__body { padding-block: var(--space-7); }
+}
+
+/* CTA: un mensaje y una acción principal */
+.ds-cta { container-type: inline-size; }
+.ds-cta__inner { display: grid; gap: var(--flow-space) var(--space-7); align-items: end; }
+@container (min-width: 48rem) {
+  .ds-cta__inner { grid-template-columns: minmax(0, 1fr) auto; }
+}

@@ -1,34 +1,49 @@
-/* Motivación Gym — tokens de color, tipografía y espaciado */
-@font-face{font-family:'Bebas Neue';src:url('fonts/BebasNeue-Regular.woff2') format('woff2');font-weight:400;font-style:normal;font-display:swap}
-@font-face{font-family:'Barlow Condensed';src:url('fonts/BarlowCondensed-Medium.woff2') format('woff2');font-weight:500;font-style:normal;font-display:swap}
-@font-face{font-family:'Barlow Condensed';src:url('fonts/BarlowCondensed-SemiBold.woff2') format('woff2');font-weight:600;font-style:normal;font-display:swap}
-@font-face{font-family:'Barlow Condensed';src:url('fonts/BarlowCondensed-Bold.woff2') format('woff2');font-weight:700;font-style:normal;font-display:swap}
-@font-face{font-family:'Barlow';src:url('fonts/Barlow-Regular.woff2') format('woff2');font-weight:400;font-style:normal;font-display:swap}
-@font-face{font-family:'Barlow';src:url('fonts/Barlow-Italic.woff2') format('woff2');font-weight:400;font-style:italic;font-display:swap}
-@font-face{font-family:'Barlow';src:url('fonts/Barlow-SemiBold.woff2') format('woff2');font-weight:600;font-style:normal;font-display:swap}
+/* Motivación Gym y Motivación Pilates — color, tipografía y espaciado · v2.0.0
+   Entrada rápida para piezas de 1080 px. Para web y papelería, usar tokens/index.css, que trae los temas completos. */
+@font-face{font-family:'Bebas Neue';src:url('assets/fonts/gym/BebasNeue-Regular.woff2') format('woff2');font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:'Barlow Condensed';src:url('assets/fonts/gym/BarlowCondensed-Medium.woff2') format('woff2');font-weight:500;font-style:normal;font-display:swap}
+@font-face{font-family:'Barlow Condensed';src:url('assets/fonts/gym/BarlowCondensed-SemiBold.woff2') format('woff2');font-weight:600;font-style:normal;font-display:swap}
+@font-face{font-family:'Barlow Condensed';src:url('assets/fonts/gym/BarlowCondensed-Bold.woff2') format('woff2');font-weight:700;font-style:normal;font-display:swap}
+@font-face{font-family:'Barlow';src:url('assets/fonts/gym/Barlow-Regular.woff2') format('woff2');font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:'Barlow';src:url('assets/fonts/gym/Barlow-Italic.woff2') format('woff2');font-weight:400;font-style:italic;font-display:swap}
+@font-face{font-family:'Barlow';src:url('assets/fonts/gym/Barlow-SemiBold.woff2') format('woff2');font-weight:600;font-style:normal;font-display:swap}
+@font-face{font-family:'Cal Sans';src:url('assets/fonts/pilates/CalSans-Regular.woff2') format('woff2');font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:'Manrope';src:url('assets/fonts/pilates/Manrope-400.woff2') format('woff2');font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:'Manrope';src:url('assets/fonts/pilates/Manrope-600.woff2') format('woff2');font-weight:600;font-style:normal;font-display:swap}
+@font-face{font-family:'Manrope';src:url('assets/fonts/pilates/Manrope-700.woff2') format('woff2');font-weight:700;font-style:normal;font-display:swap}
 :root{
+  /* Compartidos */
   --amarillo:#f5c518;
-  --negro:#0d0d0d;
-  --gris:#2a2a2a;
-  --blanco:#ffffff;
-  --gris-texto:#b8b8b8;
-  --gris-linea:#4a4a4a;
-  --velo-foto:#0d0d0db8;
-  --fondo-oscuro:#0d0d0d;
-  --fondo-campana:#f5c518;
-  --superficie:#2a2a2a;
-  --texto-sobre-oscuro:#ffffff;
-  --texto-sec-sobre-oscuro:#b8b8b8;
-  --texto-sobre-amarillo:#0d0d0d;
-  --texto-sec-sobre-amarillo:#2a2a2a;
-  --acento:#f5c518;
-  --divisor:#4a4a4a;
-  --divisor-fuerte:#f5c518;
-  --cta-fondo:#f5c518;
-  --cta-texto:#0d0d0d;
+  --negro:#1c1917;
+  --blanco:#f8f5f2;
+  --velo-foto:#1c1917b8;
+  /* Solo Gym */
+  --gris:#34302d;
+  --gris-texto:#bdb6b0;
+  --gris-linea:#554f4b;
+  /* Solo Pilates */
+  --arena:#e8dad3;
+  --rubor:#d9b3ab;
+  --rosa:#8c504a;
+  --cacao:#5c4442;
+  /* Roles de Gym (los de Pilates están en .pilates) */
+  --fondo-oscuro:var(--negro);
+  --fondo-campana:var(--amarillo);
+  --superficie:var(--gris);
+  --texto-sobre-oscuro:var(--blanco);
+  --texto-sec-sobre-oscuro:var(--gris-texto);
+  --texto-sobre-amarillo:var(--negro);
+  --texto-sec-sobre-amarillo:var(--gris);
+  --acento:var(--amarillo);
+  --divisor:var(--gris-linea);
+  --divisor-fuerte:var(--amarillo);
+  --cta-fondo:var(--amarillo);
+  --cta-texto:var(--negro);
   --font-display:"Bebas Neue", Impact, "Arial Narrow", sans-serif;
   --font-condensada:"Barlow Condensed", "Arial Narrow", sans-serif;
   --font-texto:Barlow, Arial, sans-serif;
+  --font-pilates-display:"Cal Sans", Arial, sans-serif;
+  --font-pilates-texto:Manrope, Arial, sans-serif;
   --esp-1:8px;
   --esp-2:16px;
   --esp-3:24px;
@@ -38,7 +53,9 @@
   --esp-7:80px;
   --esp-8:120px;
   --radio-0:0px;
-  --radio-s:4px;
+  --radio-superficie:64px;
+  --radio-pildora:999px;
+  --angulo-riel:7.5deg;
 }
 .display-xl{font-family:var(--font-display);font-size:200px;line-height:0.88;font-weight:400;letter-spacing:0.005em;text-transform:uppercase}
 .display-l{font-family:var(--font-display);font-size:148px;line-height:0.9;font-weight:400;letter-spacing:0.01em;text-transform:uppercase}
@@ -47,9 +64,24 @@
 .bajada{font-family:var(--font-condensada);font-size:46px;line-height:1.12;font-weight:600;letter-spacing:0.005em}
 .dato-clave{font-family:var(--font-condensada);font-size:88px;line-height:1;font-weight:700;letter-spacing:0}
 .dato{font-family:var(--font-condensada);font-size:52px;line-height:1.05;font-weight:600;letter-spacing:0}
-.etiqueta{font-family:var(--font-condensada);font-size:30px;line-height:1;font-weight:700;letter-spacing:0.12em;text-transform:uppercase}
+.etiqueta{font-family:var(--font-condensada);font-size:30px;line-height:1;font-weight:700;letter-spacing:0.08em;text-transform:uppercase}
 .pie{font-family:var(--font-condensada);font-size:28px;line-height:1.2;font-weight:600;letter-spacing:0.06em}
 .cuerpo{font-family:var(--font-texto);font-size:38px;line-height:1.34;font-weight:400;letter-spacing:0}
 .cuerpo-s{font-family:var(--font-texto);font-size:32px;line-height:1.35;font-weight:400;letter-spacing:0}
 .cita{font-family:var(--font-texto);font-size:56px;line-height:1.24;font-weight:600;letter-spacing:0}
 .legal{font-family:var(--font-texto);font-size:26px;line-height:1.3;font-weight:400;letter-spacing:0}
+/* Pilates: los mismos estilos, con su letra y su escala. Se activan con class="pilates" en el contenedor */
+.pilates{--font-display:var(--font-pilates-display);--font-condensada:var(--font-pilates-texto);--font-texto:var(--font-pilates-texto);
+  --superficie:var(--blanco);--acento:var(--rosa);--divisor:var(--rubor);--divisor-fuerte:var(--cacao);--cta-fondo:var(--negro);--cta-texto:var(--blanco)}
+.pilates :is(.display-xl,.display-l,.display-m,.display-s){text-transform:none;letter-spacing:-0.012em;word-spacing:0.08em;line-height:1.06}
+.pilates .display-xl{font-size:150px}
+.pilates .display-l{font-size:116px}
+.pilates .display-m{font-size:92px}
+.pilates .display-s{font-size:70px}
+.pilates .bajada{font-size:40px;line-height:1.35;letter-spacing:0}
+.pilates .dato-clave{font-size:64px;line-height:1.1}
+.pilates .dato{font-size:40px;line-height:1.2}
+.pilates .etiqueta{line-height:1.2;font-weight:600;letter-spacing:0;text-transform:none}
+.pilates .pie{font-size:29px;letter-spacing:0}
+.pilates .cuerpo{font-size:36px;line-height:1.5}
+.pilates .cuerpo-s{font-size:31px;line-height:1.45}

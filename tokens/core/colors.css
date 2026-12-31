@@ -1,0 +1,27 @@
+/*
+ * NIVEL 1 · Primitivos de color.
+ * Único archivo del sistema con valores HEX.
+ * Procedencia: Design System de Gym "Versión 27´" y Design System de Pilates
+ * "Carbón y arena" (25/12/2026). Detalle en docs/source-audit.md.
+ */
+:root {
+  /* Compartidos por Gym y Pilates */
+  --brand-yellow: #F5C518;
+  --brand-black: #1C1917;
+  --brand-white: #F8F5F2;
+
+  /* Gym. Negro y blanco apuntan al valor compartido aprobado. */
+  --gym-black: var(--brand-black);
+  --gym-white: var(--brand-white);
+  --gym-gray: #34302D;
+  --gym-gray-line: #554F4B;
+  --gym-gray-text: #BDB6B0;
+
+  /* Pilates */
+  --pilates-black: var(--brand-black);
+  --pilates-white: var(--brand-white);
+  --pilates-sand: #E8DAD3;
+  --pilates-blush: #D9B3AB;
+  --pilates-rose: #8C504A;
+  --pilates-cocoa: #5C4442;
+}

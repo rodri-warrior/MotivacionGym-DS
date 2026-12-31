@@ -1,0 +1,27 @@
+/* NIVEL 1 · Primitivos tipográficos. Las fuentes se cargan en tokens/<tema>/fonts.css. */
+:root {
+  --font-gym-display: 'Bebas Neue', Impact, 'Arial Narrow', sans-serif;
+  --font-gym-condensed: 'Barlow Condensed', 'Arial Narrow', sans-serif;
+  --font-gym-body: 'Barlow', Arial, sans-serif;
+  --font-pilates-display: 'Cal Sans', Arial, sans-serif;
+  --font-pilates-body: 'Manrope', Arial, sans-serif;
+
+  --text-xs: 0.75rem;
+  --text-sm: 0.875rem;
+  --text-base: 1rem;
+  --text-lg: 1.25rem;
+  --text-xl: 1.5rem;
+  --text-2xl: 2rem;
+  --text-3xl: 3rem;
+  --text-hero: clamp(3rem, 7vw, 7rem);
+
+  --leading-tight: 1;
+  --leading-heading: 1.1;
+  --leading-body: 1.5;
+
+  /* Pesos disponibles por familia: ver docs/source-audit.md */
+  --weight-regular: 400;
+  --weight-medium: 500;
+  --weight-semibold: 600;
+  --weight-bold: 700;
+}

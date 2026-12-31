@@ -1,0 +1,38 @@
+/*
+ * Horario. Lista de turnos: día, franja y detalle.
+ * Gym: tabla continua con regla fuerte. Pilates: cada turno en su propia superficie.
+ */
+.ds-schedule {
+  container-type: inline-size;
+  display: grid;
+  gap: var(--row-gap);
+  margin: 0;
+  padding: 0;
+  border-top: var(--schedule-rule) solid var(--color-accent);
+  list-style: none;
+}
+.ds-schedule__row {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: var(--space-1) var(--space-4);
+  align-items: baseline;
+  padding: var(--row-padding);
+  border-bottom: var(--row-divider) solid var(--color-divider);
+  border-radius: var(--row-radius);
+  background: var(--row-surface);
+}
+.ds-schedule__day {
+  margin: 0;
+  font-family: var(--font-display);
+  font-weight: var(--weight-regular);
+  font-size: var(--row-title-size);
+  line-height: 1.05;
+  letter-spacing: var(--title-tracking);
+  text-transform: var(--title-case);
+}
+.ds-schedule__time { margin: 0; font-family: var(--font-data); font-weight: var(--weight-bold); font-size: var(--data-size); line-height: 1.2; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.ds-schedule__detail { grid-column: 1 / -1; margin: 0; font-family: var(--font-data); font-size: var(--data-size); line-height: 1.3; color: var(--color-text-secondary); }
+@container (min-width: 34rem) {
+  .ds-schedule__row { grid-template-columns: minmax(0, 1.1fr) minmax(0, 1.2fr) minmax(0, 1.2fr); }
+  .ds-schedule__detail { grid-column: auto; }
+}

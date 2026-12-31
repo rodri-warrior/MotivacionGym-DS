@@ -1,5 +1,17 @@
 # Voz, captions y CTA
 
+## Dos voces
+
+| | Gym | Pilates |
+|---|---|---|
+| Tono | Directo y con ritmo | Pausado y atento |
+| Título | «CADA DÍA SUMA» | «Tomate tu tiempo» |
+| Invita con | Vení, entrená, sumate | Conocé, probá, consultá |
+| CTA | Consultá por WhatsApp | Consultá por un turno |
+| Hashtag en la pieza | #siempremotivados | No lleva |
+
+Las dos: voseo, de cerca, sin culpa, sin promesas y sin consejos médicos.
+
 ## Fórmulas de caption
 
 Estructura base: **gancho (1 línea) → dato o valor (1–3 líneas) → invitación → contacto → #siempremotivados**. Los datos entre corchetes se completan siempre con información real.
@@ -30,6 +42,15 @@ Estructura base: **gancho (1 línea) → dato o valor (1–3 líneas) → invita
 > Etiquetá a esa persona que siempre te motiva a venir.
 > #siempremotivados
 
+**Pilates**
+> Tomate un rato para vos. Te guiamos desde la primera clase.
+> Consultá por un turno al [WHATSAPP].
+
+> ¿Es tu primera clase? No hace falta saber: empezás desde donde estás.
+> Escribinos y coordinamos.
+
+Los captions de Pilates no llevan #siempremotivados: es el lema de Gym.
+
 ## CTA en las piezas
 
 El CTA de una imagen es un **llamado visual**, no un botón: no dice “tocá acá” ni simula enlaces. Uno por pieza (más un secundario de texto si hace falta).
@@ -45,8 +66,8 @@ Largo máximo: 28 caracteres. Verbo en voseo al inicio.
 
 ## Hashtag
 
-**#siempremotivados**, siempre en minúsculas y sin espacios. En la pieza va en el **pie, a la derecha, en `texto-sec`** o en la **franja lateral** (línea Oscuro con franja): nunca más grande que el pie ni compitiendo con el título. En el caption va al final, una sola vez, junto con 3–5 hashtags específicos como máximo.
+**#siempremotivados**, siempre en minúsculas y sin espacios. En la pieza va en el **pie, a la derecha, en `texto-sec`**, solo en Gym: nunca más grande que el pie ni compitiendo con el título. En el caption va al final, una sola vez, junto con 3–5 hashtags específicos como máximo.
 
 ## Datos y placeholders
 
-Estas variables se ven siempre como variables hasta que se completan: [HORARIO], [FECHA], [ACTIVIDAD], [PRECIO], [VIGENCIA], [CONDICIONES], [DIRECCIÓN], [WHATSAPP], [INSTAGRAM], [NOMBRE], [FOTO DEL GYM] y [LOGO]. **Nunca** se inventan precios, horarios, promociones, profesionales ni testimonios. Los testimonios de muestra llevan la marca “Testimonio ficticio · muestra”; un testimonio real se publica solo con autorización escrita de la persona.
+Estas variables se ven siempre como variables hasta que se completan: [HORARIO], [FECHA], [ACTIVIDAD], [PRECIO], [VIGENCIA], [CONDICIONES], [DIRECCIÓN], [WHATSAPP], [INSTAGRAM], [NOMBRE], [FOTO DEL GYM] y [LOGO]. **Nunca** se inventan precios, horarios, promociones, profesionales ni testimonios. No escribimos testimonios nosotros: la plantilla trae `[CITA TEXTUAL APROBADA POR LA PERSONA]` y la marca “Muestra” hasta que haya una cita real con autorización escrita.

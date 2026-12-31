@@ -2,3 +2,4 @@ desktop.ini
 Thumbs.db
 *.tmp
 .DS_Store
+node_modules

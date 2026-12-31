@@ -1,5 +1,14 @@
 # MG / Fundamentos / Recursos gráficos
 
-Franja lateral, separador barra, barra inclinada, trama, reglas, etiquetas y numeradores.
+**Gym (oficiales de la Versión 27´)**
+- **Riel:** tres tramos 60 / 15 / 25, separación 0,8 del alto, extremos a 7,5°. Debajo del título o al pie, uno por pieza. Nunca como viñeta ni repetido.
+- **Corte a 7,5°:** único ángulo. Un borde por foto o bloque.
+- **Franja amarilla** (`mg-barra-mov`), **trama** (solo fondos sin texto) y **etiqueta** (fondo inclinado, texto derecho).
+- **Riel vertical:** la línea «Oscuro con riel». Cuenta como el riel de la pieza.
 
-Cuándo usarlos: franja → línea Oscuro con franja (educación, carruseles, testimonios); separador barra → cerrar un título de campaña o portada; barra inclinada → solo campaña, una por pieza; trama → solo en la versión sin foto; etiquetas → una categoría por pieza. Para no sobrecargar: máximo dos recursos además del logo, y nunca un recurso detrás de un texto que hay que leer.
+**Pilates (arco, píldora y superficie: propuestos)**
+- **Punto sol:** círculo amarillo, uno chico o uno grande detrás de la foto. Aparte, puede marcar los renglones de una lista.
+- **Arco:** marco de foto, radio = mitad del ancho. **Píldora:** acciones y nombres. **Superficie:** una idea, nunca una dentro de otra.
+- **M Cinta:** es logo, no recurso. No se corta, no se repite, no va de fondo.
+
+SVG en `assets/graphic-elements/`. **En código:** `MG.separador()`, `MG.sol(d)`, `MG.foto({ corte: 'abajo'|'izquierda'|'derecha' })`, `MG.foto({ arco: true })`.

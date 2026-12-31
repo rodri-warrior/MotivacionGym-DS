@@ -1,5 +1,5 @@
 # Ejemplos aplicados
 
-Las 12 familias con contenido de muestra, incluidos los casos de validación: “TU PRIMER DÍA EMPIEZA ACÁ”, “CONOCÉ MUSCULACIÓN”, “HORARIOS DE LA SEMANA”, “ESTE FERIADO, CONSULTÁ NUESTRO HORARIO” y “CADA ENTRENAMIENTO SUMA”.
+Las 12 familias con contenido de muestra, en Gym y en Pilates. Cada marca trae sus propios textos iniciales: directos y con ritmo en Gym, pausados y atentos en Pilates.
 
-Los textos de ejemplo están en el Estudio MG como valores iniciales de cada plantilla (“Volver al ejemplo” los restaura). Los datos comerciales son placeholders visibles.
+Son los valores iniciales del Estudio MG («Volver al ejemplo» los restaura). Los datos comerciales y las citas son corchetes visibles.

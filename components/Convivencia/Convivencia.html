@@ -1,0 +1,14 @@
+<!-- @dsCard group="1 · Fundamentos" height=460 -->
+<!doctype html>
+<html lang="es"><head><link rel="stylesheet" href="../../colors_and_type.css"><link rel="stylesheet" href="../../_ds_bundle.css"><script src="../../_ds_bundle.js"></script><meta charset="utf-8"><title>Convivencia</title>
+<style>html,body{margin:0}body{padding:16px;background:#f8f5f2;color:#1c1917;font-family:Barlow,Arial,sans-serif}.nota{font:500 14px/1.45 Barlow,Arial,sans-serif;color:#34302d;max-width:900px;margin:0 0 12px}.t{font:700 12px/1 'Barlow Condensed',Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#34302d;margin:18px 0 8px}</style></head>
+<body>
+<p class="nota"><b>Dos marcas, un lugar.</b> Cuando hablan las dos, van en bloques iguales: cada uno con su fondo, su letra, su recurso y su firma. Sin línea, signo más ni «by».</p><div id="r" style="display:flex;gap:24px;flex-wrap:wrap;align-items:flex-start"></div><div id="n" style="font:14px/1.5 Barlow;max-width:900px;margin-top:16px"></div>
+<script>
+function mitad(l,html,w,h){var p=MG.marcaDe(l)==='pilates';return '<div class="mg mg--'+l+(p?' mg--pil':' mg--gym')+'" style="width:'+w+'px;height:'+h+'px;padding:70px;display:flex;flex-direction:column;justify-content:space-between">'+html+'</div>'}
+function dos(a,b,w,h,e){return '<div style="width:'+w*2*e+'px;height:'+h*e+'px;overflow:hidden"><div style="display:flex;transform:scale('+e+');transform-origin:0 0;width:'+w*2+'px">'+mitad(a[0],a[1],w,h)+mitad(b[0],b[1],w,h)+'</div></div>'}
+document.getElementById('r').innerHTML=dos(['amarillo','<div><h2 class="mg-display-xl">Qué<br>bueno<br>verte</h2><div style="height:40px"></div>'+MG.separador({corto:true})+'</div>'+MG.logo({linea:'amarillo',version:'horizontal',ancho:420})],['arena','<h2 class="mg-display-l">Tomate<br>tu tiempo</h2><div style="position:absolute;right:-60px;top:480px">'+MG.sol(380)+'</div>'+MG.logo({linea:'arena',version:'linea',ancho:560})],900,1000,.3)+
+dos(['oscuro','<div>'+MG.logo({linea:'oscuro',version:'frente',ancho:420})+'<div style="height:60px"></div><h2 class="mg-display-m">Horarios</h2></div>'+MG.tablaSemanal({filas:'Lunes | [HORARIO]\nMartes | [HORARIO]\nMiércoles | [HORARIO]',cabecera:false})],['arena','<div>'+MG.logo({linea:'arena',ancho:460})+'<div style="height:60px"></div><h2 class="mg-display-m">Turnos</h2></div>'+MG.tablaSemanal({filas:'Lunes | [TURNOS]\nMartes | [TURNOS]\nMiércoles | [TURNOS]',cabecera:false})],780,1000,.3);
+document.getElementById('n').innerHTML='<b>Lidera Gym:</b> el tema es entrenar; Pilates no firma. <b>Lidera Pilates:</b> el tema es la clase; Gym no firma. <b>Mitades iguales:</b> horarios, fachada, recepción. <b>Habla la casa:</b> «Motivación» va escrito en el texto, nunca como logo.';
+</script>
+</body></html>

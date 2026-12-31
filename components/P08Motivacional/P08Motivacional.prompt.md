@@ -8,6 +8,6 @@ Publicación motivacional: frase tipográfica protagonista, con o sin foto en bl
 
 **Campos editables:** Frase (máx. 3 líneas), bajada, foto opcional. Instagram, WhatsApp y dirección se cargan una vez en el Estudio MG.
 
-**Cómo editarla:** Estudio MG → Plantilla “08 · …” → Textos → Descargar PNG. Nombre de archivo: `MG_Plantilla_…_FeedVertical_….png`.
+**Cómo editarla:** Estudio MG → marca → Plantilla “08 · …” → Textos → Descargar PNG. Nombre de archivo: `MG_Plantilla_…_FeedVertical_….png` (Gym) o `MP_…` (Pilates).
 
-**En código:** `MG.render('motivacional', 'v'|'s'|'h', { linea, datos, conFoto, foto, variante, slide })`
+**En código:** `MG.render('motivacional', 'v'|'s'|'h', { marca: 'gym'|'pilates', linea, datos, conFoto, foto, variante, slide })`

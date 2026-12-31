@@ -1,0 +1,8 @@
+/* Fuentes oficiales, servidas desde el proyecto. */
+@font-face { font-family: 'Bebas Neue'; font-weight: 400; font-style: normal; font-display: swap; src: url('../../assets/fonts/gym/BebasNeue-Regular.woff2') format('woff2'); }
+@font-face { font-family: 'Barlow Condensed'; font-weight: 500; font-style: normal; font-display: swap; src: url('../../assets/fonts/gym/BarlowCondensed-Medium.woff2') format('woff2'); }
+@font-face { font-family: 'Barlow Condensed'; font-weight: 600; font-style: normal; font-display: swap; src: url('../../assets/fonts/gym/BarlowCondensed-SemiBold.woff2') format('woff2'); }
+@font-face { font-family: 'Barlow Condensed'; font-weight: 700; font-style: normal; font-display: swap; src: url('../../assets/fonts/gym/BarlowCondensed-Bold.woff2') format('woff2'); }
+@font-face { font-family: 'Barlow'; font-weight: 400; font-style: normal; font-display: swap; src: url('../../assets/fonts/gym/Barlow-Regular.woff2') format('woff2'); }
+@font-face { font-family: 'Barlow'; font-weight: 400; font-style: italic; font-display: swap; src: url('../../assets/fonts/gym/Barlow-Italic.woff2') format('woff2'); }
+@font-face { font-family: 'Barlow'; font-weight: 600; font-style: normal; font-display: swap; src: url('../../assets/fonts/gym/Barlow-SemiBold.woff2') format('woff2'); }

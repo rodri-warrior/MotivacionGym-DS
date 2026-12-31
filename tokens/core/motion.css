@@ -1,0 +1,17 @@
+/* NIVEL 1 · Movimiento. Con movimiento reducido, todas las duraciones pasan a cero. */
+:root {
+  --duration-none: 0ms;
+  --duration-fast: 120ms;
+  --duration-normal: 220ms;
+  --duration-slow: 400ms;
+
+  --ease-direct: cubic-bezier(0.2, 0, 0, 1);
+  --ease-soft: cubic-bezier(0.22, 0.8, 0.28, 1);
+}
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --duration-fast: 0ms;
+    --duration-normal: 0ms;
+    --duration-slow: 0ms;
+  }
+}

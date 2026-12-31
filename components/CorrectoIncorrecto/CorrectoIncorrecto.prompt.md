@@ -1,3 +1,3 @@
 # MG / Calidad / Usos correctos e incorrectos
 
-Seis errores frecuentes y cómo se resuelven: contraste (amarillo sobre blanco), texto largo achicado, logo directo sobre foto, saturación de recursos, voz de castigo (“no hay excusas”) y adaptación estirada en vez de reacomodada.
+Nueve errores frecuentes y cómo se resuelven: contraste, texto largo achicado, logo sobre foto, saturación de recursos, voz de castigo («no hay excusas»), mezclar la letra o la forma de las dos marcas, llenar de puntos sol, poner Pilates sobre amarillo pleno y estirar en vez de reacomodar.

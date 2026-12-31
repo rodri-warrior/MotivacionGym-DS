@@ -1,0 +1,20 @@
+/* NIVEL 1 · Forma. xs sale de Gym (radio-s); sm, md, lg y pill, de Pilates. */
+:root {
+  --radius-none: 0;
+  --radius-xs: 0.25rem;
+  --radius-sm: 0.5rem;
+  --radius-md: 1rem;
+  --radius-lg: 2rem;
+  --radius-pill: 999px;
+
+  /* Inclinación única de Gym: la de la M y el riel */
+  --angle-none: 0deg;
+  --angle-rail: 7.5deg;
+
+  --stroke-thin: 1px;
+  --stroke-base: 2px;
+  --stroke-strong: 3px;
+  --stroke-rule: 4px;
+
+  --shadow-none: none;
+}

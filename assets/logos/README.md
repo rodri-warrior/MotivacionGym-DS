@@ -1,1 +1,7 @@
-Logo de Motivación Gym vectorizado a partir del PNG original (trazado, sin redibujar). `mg-logo-blanco` para fondos negros y grises; `mg-logo-negro` para amarillo; `mg-logo-amarillo` solo sobre negro y como alternativa puntual. Los PNG son transparentes, de 2400 px. `mg-logo-original.png` es el archivo recibido, como referencia. Protección: ¼ de la altura del logo por lado; ancho mínimo en piezas de 1080 px: 120 px.
+Logos oficiales, copias exactas. `npm run probar` compara sus huellas con las del paquete de marca.
+
+- `gym/motivacion-gym-<versión>-<terminación>.svg`: Versión 27´. Versiones `horizontal`, `frente`, `nombre`, `vertical`, `compacta`, `isotipo` y `minimo`. Terminaciones `color` (fondo claro), `negativo` (fondo oscuro), `sobre-amarillo`, `mono-negro` y `mono-blanco`.
+- `pilates/<versión>-<terminación>.svg`: `principal-punto-sol`, `apilado`, `linea`, `inicial`, `con-simbolo` e `isotipo` (M Cinta). Terminaciones `color`, `negativo`, `negro` y `blanco`. Las `rosa` siguen propuestas.
+- Los de Pilates traen la zona de protección adentro; los de Gym, en `../graphic-elements/gym/construccion/`.
+
+No se redibujan, recolorean, giran ni estiran. No existe un logo «Motivación» solo. El logo de la versión 1 (`mg-logo-*`) está retirado.

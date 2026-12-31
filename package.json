@@ -1,0 +1,13 @@
+{
+  "name": "motivacion-design-system",
+  "private": true,
+  "version": "2.0.0",
+  "type": "module",
+  "scripts": {
+    "construir": "node scripts/construir.mjs",
+    "probar": "node tests/probar.mjs"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.66.1"
+  }
+}

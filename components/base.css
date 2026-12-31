@@ -1,0 +1,46 @@
+/*
+ * Base. Todo elemento con data-theme es una superficie: pinta su fondo, su tinta y su letra.
+ * :where() deja la especificidad en cero para que el proyecto que lo use pueda ajustar.
+ */
+:where([data-theme]) {
+  background-color: var(--color-bg);
+  color: var(--color-text);
+  font-family: var(--font-body);
+  font-size: var(--body-size);
+  line-height: var(--leading-body);
+}
+:where([class*='ds-'], [class*='ds-']::before, [class*='ds-']::after) { box-sizing: border-box; }
+:where([data-theme]) :where(a, button, summary, [tabindex]):focus-visible {
+  outline: var(--stroke-strong) solid var(--color-focus);
+  outline-offset: var(--space-1);
+}
+
+.ds-container {
+  width: 100%;
+  max-width: calc(var(--layout-max) + 2 * var(--layout-gutter));
+  margin-inline: auto;
+  padding-inline: var(--layout-gutter);
+}
+.ds-section { padding-block: var(--section-space); }
+.ds-stack { display: grid; gap: var(--flow-space); justify-items: start; align-content: start; }
+.ds-actions { display: flex; flex-wrap: wrap; gap: var(--space-3) var(--space-4); align-items: center; }
+
+/* Separador: riel en Gym, punto sol en Pilates */
+.ds-rule {
+  display: block;
+  flex: none;
+  width: var(--rule-width);
+  max-width: 100%;
+  height: var(--rule-height);
+  margin: 0;
+  border: 0;
+  border-radius: var(--rule-radius);
+  background: var(--rule-image);
+  transform: skewX(calc(var(--brand-angle) * -1));
+}
+
+.ds-visually-hidden {
+  position: absolute; width: 1px; height: 1px; margin: -1px; padding: 0; border: 0;
+  overflow: hidden; clip-path: inset(50%); white-space: nowrap;
+}
+.ds-icon { flex: none; width: 1.5em; height: 1.5em; fill: none; stroke: currentColor; stroke-width: 4; stroke-linecap: square; stroke-linejoin: miter; }

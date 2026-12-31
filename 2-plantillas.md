@@ -1,30 +1,34 @@
 # Mapa de plantillas
 
-Cada familia tiene una **plantilla maestra en Feed vertical 4:5** y adaptaciones reacomodadas a **1:1** y **9:16**. Todas funcionan en las tres líneas (Oscuro, Amarillo, Oscuro con franja); la ★ es la recomendada.
+Cada familia existe en las dos marcas, con una **plantilla maestra en Feed vertical 4:5** y adaptaciones reacomodadas a **1:1** y **9:16**. Funciona en todas las líneas de su marca; la tabla dice cuál se recomienda (★ en el Estudio).
 
-| # | Familia | Línea ★ | Nivel | Composición | Foto | Variantes |
-|---|---|---|---|---|---|---|
-| 01 | Horarios habituales | Oscuro | Informativo | Tabla semanal de 3 columnas | — | — |
-| 02 | Cambio de horario o feriado | Amarillo | Informativo | Título + panel de fecha y horario | — | — |
-| 03 | Presentación de una actividad | Oscuro | Comunidad | Foto arriba (4:5, 9:16) / al costado (1:1) + datos + CTA | Sí / sin foto | — |
-| 04 | Propuesta comercial o promoción | Amarillo | Campaña | Título grande + bloque de precio opcional + CTA + letra chica | — | Sin precio |
-| 05 | Evento o desafío de comunidad | Oscuro | Campaña | Foto a sangre + panel de datos / barra inclinada en 1:1 | Sí / sin foto | — |
-| 06 | Consejo de entrenamiento | Franja | Educación | Número gigante + título + texto + firma | — | Mito / realidad |
-| 07 | Carrusel educativo | Franja | Educación | 5 slides: portada, introducción, desarrollo, lista, cierre | — | — |
-| 08 | Publicación motivacional | Amarillo | Campaña | Frase tipográfica protagonista | Opcional (B/N) | Con / sin foto |
-| 09 | Presentación del staff | Oscuro | Comunidad | Retrato + nombre + rol + especialidades | Sí / sin foto | — |
-| 10 | Testimonio o historia de comunidad | Franja | Comunidad | Comillas + cita + firma con foto chica | Mini | Marca “ficticio” |
-| 11 | Aviso operativo o normas | Oscuro | Informativo | Lista con íconos + aviso destacado | — | Aviso operativo |
-| 12 | Pregunta frecuente / primera visita | Franja | Educación | Título + 3 preguntas (2 en 1:1) + CTA | — | — |
+| # | Familia | ★ Gym | ★ Pilates | Nivel | Composición | Foto | Variantes |
+|---|---|---|---|---|---|---|---|
+| 01 | Horarios habituales | Oscuro | Arena | Informativo | Tabla semanal; en Pilates, una píldora por turno | — | — |
+| 02 | Cambio de horario o feriado | Amarillo | Rubor | Informativo | Título + panel de fecha y horario | — | — |
+| 03 | Presentación de una actividad | Oscuro | Arena | Comunidad | Gym: foto con corte a 7,5°. Pilates: arco y punto sol. Datos + CTA | Sí / sin foto | — |
+| 04 | Propuesta comercial | Amarillo | Rubor | Campaña | Título grande + precio opcional + CTA + letra chica | — | Sin precio |
+| 05 | Evento o desafío | Oscuro | Blanco cálido | Campaña | Gym: foto a sangre con velo. Pilates: arco | Sí / sin foto | — |
+| 06 | Consejo | Oscuro con riel | Blanco cálido | Educación | Número grande + título + texto + firma | — | Mito / realidad |
+| 07 | Carrusel educativo | Oscuro con riel | Arena | Educación | 5 slides: portada, introducción, desarrollo, lista, cierre | — | — |
+| 08 | Motivacional | Amarillo | Cacao | Campaña | Frase protagonista | Opcional | Con / sin foto |
+| 09 | Presentación del staff | Oscuro | Arena | Comunidad | Retrato + nombre + rol + especialidades | Sí / sin foto | — |
+| 10 | Testimonio | Oscuro con riel | Rubor | Comunidad | Comillas + cita + firma | Mini | Marca de muestra |
+| 11 | Normas o aviso operativo | Oscuro | Arena | Informativo | Lista + aviso destacado | — | Aviso operativo |
+| 12 | Primera visita | Blanco | Blanco cálido | Educación | Título + 3 preguntas (2 en 1:1) + CTA | — | — |
+
+En Gym, el evento a sangre (4:5 y 9:16) va siempre sobre velo negro, aunque se elija Amarillo o Blanco: el texto necesita ese fondo.
+
+Para YouTube, Reel con títulos, podcast, campañas y cartelería: `templates/`.
 
 ## Carruseles
 
-- **Portada**: antetítulo + título display-xl + separador barra + “DESLIZÁ →”. El título tiene que funcionar solo en la grilla.
+- **Portada**: antetítulo + título display-xl + Riel o punto sol + “Deslizá”. El título tiene que funcionar solo en la grilla.
 - **Introducción**: 1 título + 1 párrafo (máx. 170 caracteres).
 - **Desarrollo**: 2 pasos numerados (01, 02) por slide como máximo.
 - **Lista**: 1 título + hasta 5 ítems de una línea.
-- **Cierre**: pregunta o invitación + CTA + pie completo. Sin “DESLIZÁ”.
-- **Continuidad**: el numerador `01 / 05` con barra de progreso va arriba a la derecha en todas; “DESLIZÁ →” (portada) y “SEGUÍ →” (intermedias) abajo a la derecha. Misma línea visual en todas las slides.
+- **Cierre**: pregunta o invitación + CTA + pie completo. Sin “Deslizá”.
+- **Continuidad**: el numerador (`1 / 5` en Gym, puntos en Pilates) va arriba a la derecha en todas; “Deslizá” (portada) y “Seguí” (intermedias), abajo a la izquierda. Misma línea visual en todas las slides.
 - **Cantidad**: entre 3 y 10 slides; una idea por slide. Si un slide necesita más texto, partilo en dos.
 - En **historias**, el carrusel se publica como secuencia 9:16 con las mismas slides (el Estudio las reacomoda).
 
