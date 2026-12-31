@@ -8,6 +8,6 @@ Carrusel educativo de 5 slides: portada, introducción, desarrollo, lista y cier
 
 **Campos editables:** Todos los textos por slide. Numeración automática. Instagram, WhatsApp y dirección se cargan una vez en el Estudio MG.
 
-**Cómo editarla:** Estudio MG → Plantilla “07 · …” → Textos → Descargar PNG. Nombre de archivo: `MG_Plantilla_…_FeedVertical_….png`.
+**Cómo editarla:** Estudio MG → marca → Plantilla “07 · …” → Textos → Descargar PNG. Nombre de archivo: `MG_Plantilla_…_FeedVertical_….png` (Gym) o `MP_…` (Pilates).
 
-**En código:** `MG.render('carrusel', 'v'|'s'|'h', { linea, datos, conFoto, foto, variante, slide })`
+**En código:** `MG.render('carrusel', 'v'|'s'|'h', { marca: 'gym'|'pilates', linea, datos, conFoto, foto, variante, slide })`

@@ -2,7 +2,7 @@
 
 Cierra la pieza con el contacto y #siempremotivados, en tamaño discreto.
 
-**Variantes:** Mínimo (Instagram + hashtag) · Contacto (+ WhatsApp) · Completo (+ dirección) · Con borde superior · Sin hashtag (cuando la franja ya lo muestra o no hay lugar).
+**Variantes:** Mínimo (Instagram + hashtag) · Contacto (+ WhatsApp) · Completo (+ dirección) · Con borde superior · Sin hashtag (si no hay lugar; Pilates no lo usa).
 
 **Campos editables:** Instagram, WhatsApp, dirección (se cargan una vez en el Estudio).
 

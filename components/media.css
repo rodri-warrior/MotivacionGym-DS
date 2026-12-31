@@ -1,0 +1,34 @@
+/*
+ * Bloque fotográfico. Declarar la proporción con --media-ratio (ancho / alto).
+ * --feature aplica el gesto de marca: corte a 7,5° en Gym, arco en Pilates.
+ */
+.ds-media {
+  --media-ratio: 1.5;
+  position: relative;
+  display: block;
+  margin: 0;
+  aspect-ratio: var(--media-ratio);
+  border-radius: var(--radius-media);
+  background: var(--color-soft);
+  color: var(--color-on-soft);
+  overflow: hidden;
+}
+.ds-media > img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.ds-media--feature {
+  --media-cut: calc(100% * tan(var(--brand-angle)) / var(--media-ratio));
+  clip-path: polygon(0 0, 100% 0, calc(100% - var(--media-cut)) 100%, 0 100%);
+  border-radius: var(--media-arch) var(--media-arch) var(--radius-media) var(--radius-media)
+    / calc(var(--media-arch) * var(--media-ratio)) calc(var(--media-arch) * var(--media-ratio)) var(--radius-media) var(--radius-media);
+}
+.ds-media--feature-start { clip-path: polygon(var(--media-cut) 0, 100% 0, 100% 100%, 0 100%); }
+/* El texto sobre foto va siempre en placa sólida */
+.ds-media__caption {
+  position: absolute; left: 0; bottom: 0;
+  margin: var(--space-3);
+  padding: var(--space-1) var(--space-3);
+  border-radius: var(--radius-badge);
+  background: var(--color-bg);
+  color: var(--color-text);
+  font-family: var(--font-data); font-weight: var(--weight-semibold); font-size: var(--text-sm); line-height: 1.4;
+}
+.ds-media--empty { display: grid; place-items: center; padding: var(--space-5); text-align: center; }

@@ -1,0 +1,32 @@
+/* Panel de marca: superficie propia para un logo oficial y su mensaje */
+.ds-brand-panel {
+  display: grid;
+  gap: var(--flow-space);
+  justify-items: start;
+  align-content: space-between;
+  min-width: 0;
+  padding: clamp(var(--space-5), 4vw, var(--space-8));
+}
+.ds-brand-panel--rounded { border-radius: var(--radius-card); }
+.ds-brand-grid { display: grid; }
+@media (min-width: 60rem) { .ds-brand-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+
+/*
+ * Logo. --logo-size es el alto del dibujo, no el del archivo.
+ * Los logotipos de Pilates traen la zona de protección adentro del SVG y los de Gym no:
+ * los modificadores compensan esa zona para que el dibujo quede alineado y a la par.
+ * El archivo nunca se estira: solo se fija el alto.
+ */
+.ds-logo {
+  --logo-size: 3rem;
+  --logo-file: 1; --logo-top: 0; --logo-right: 0; --logo-bottom: 0; --logo-left: 0;
+  display: block;
+  flex: none;
+  width: auto;
+  max-width: none;
+  height: calc(var(--logo-size) * var(--logo-file));
+  margin: calc(var(--logo-size) * var(--logo-top) * -1) calc(var(--logo-size) * var(--logo-right) * -1) calc(var(--logo-size) * var(--logo-bottom) * -1) calc(var(--logo-size) * var(--logo-left) * -1);
+}
+.ds-logo--pilates-linea { --logo-file: 1.8125; --logo-top: 0.4625; --logo-right: 0.3875; --logo-bottom: 0.35; --logo-left: 0.41875; }
+.ds-logo--pilates-punto { --logo-file: 1.2281; --logo-top: 0.1278; --logo-right: 0.1604; --logo-bottom: 0.1003; --logo-left: 0.1729; }
+.ds-logo--pilates-simbolo { --logo-file: 1.3971; --logo-top: 0.1912; --logo-right: 0.1667; --logo-bottom: 0.2059; --logo-left: 0.1471; }

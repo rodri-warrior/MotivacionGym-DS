@@ -1,6 +1,6 @@
 # MG / Componente / Paso numerado
 
-Explica un paso o consejo con un número grande en Bebas Neue.
+Explica un paso o consejo con un número grande.
 
 **Variantes:** Tamaño normal · Compacto (1:1).
 

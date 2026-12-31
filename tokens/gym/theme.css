@@ -1,0 +1,151 @@
+/*
+ * NIVELES 2 Y 3 · Tema Motivación Gym (Versión 27´, sistema Riel).
+ * Asigna los roles semánticos. Gym y Pilates definen exactamente los mismos roles:
+ * así, un bloque anidado reemplaza todo y no hereda nada del tema de afuera.
+ * tests/tokens.test.mjs falla si un tema agrega un rol y el otro no.
+ */
+[data-theme='gym'] {
+  color-scheme: dark;
+
+  /* Color */
+  --color-bg: var(--gym-black);
+  --color-surface: var(--gym-gray);
+  --color-text: var(--gym-white);
+  --color-text-secondary: var(--gym-gray-text);
+  --color-accent: var(--brand-yellow);
+  --color-on-accent: var(--gym-black);
+  --color-detail: var(--brand-yellow);
+  --color-soft: var(--gym-gray);
+  --color-on-soft: var(--gym-white);
+  --color-deep: var(--gym-black);
+  --color-on-deep: var(--gym-white);
+  --color-action-bg: var(--brand-yellow);
+  --color-action-text: var(--gym-black);
+  --color-action-bg-hover: var(--gym-white);
+  --color-action-text-hover: var(--gym-black);
+  --color-border: var(--gym-white);
+  --color-divider: var(--gym-gray-line);
+  --color-focus: var(--brand-yellow);
+
+  /* Tipografía */
+  --font-display: var(--font-gym-display);
+  --font-body: var(--font-gym-body);
+  --font-data: var(--font-gym-condensed);
+
+  --title-case: uppercase;
+  --title-leading: 0.92;
+  --title-tracking: 0.01em;
+  --title-word-space: 0;
+  --title-hero: clamp(3.75rem, 11vw, 10rem);
+  --title-1: clamp(3rem, 6.4vw, 6rem);
+  --title-2: clamp(2.25rem, 4vw, 3.5rem);
+  --title-3: 2.25rem;
+
+  --body-size: 1.125rem;
+  --body-lead: clamp(1.25rem, 1.7vw, 1.5rem);
+  --lead-weight: var(--weight-semibold);
+  --lead-family: var(--font-gym-condensed);
+
+  --label-case: uppercase;
+  --label-size: 1.0625rem;
+  --label-weight: var(--weight-bold);
+  --label-tracking: 0.1em;
+  --data-size: 1.375rem;
+  --data-weight: var(--weight-semibold);
+
+  /* Forma: rectas y cortes a 7,5° */
+  --brand-angle: var(--angle-rail);
+  --radius-button: var(--radius-none);
+  --radius-badge: var(--radius-none);
+  --radius-card: var(--radius-none);
+  --radius-media: var(--radius-none);
+  --media-arch: 0%;
+
+  /* Componentes */
+  --button-size: 1.3125rem;
+  --button-weight: var(--weight-bold);
+  --button-padding: 1.875rem;
+  --button-stroke: var(--stroke-strong);
+  --badge-size: 1.0625rem;
+  --badge-case: uppercase;
+  --badge-tracking: 0.08em;
+  --card-padding: var(--space-5);
+  --card-media-inset: 0rem;
+  --card-rule: var(--stroke-rule);
+  --row-gap: 0rem;
+  --row-surface: transparent;
+  --row-radius: var(--radius-none);
+  --row-padding: var(--space-4) 0rem;
+  --row-divider: var(--stroke-base);
+  --schedule-rule: var(--stroke-rule);
+  --row-title-size: 2rem;
+
+  /* Separador: riel de tres tramos 60 / 15 / 25, separados por 0,8 de su alto */
+  --rule-line: var(--gym-white);
+  --rule-accent: var(--brand-yellow);
+  --rule-width: 13rem;
+  --rule-height: 0.625rem;
+  --rule-radius: var(--radius-none);
+  --rule-image: linear-gradient(90deg,
+    var(--rule-line) 0 calc(60% - 0.96 * var(--rule-height)),
+    transparent 0 calc(60% - 0.16 * var(--rule-height)),
+    var(--rule-accent) 0 calc(75% - 0.4 * var(--rule-height)),
+    transparent 0 calc(75% + 0.4 * var(--rule-height)),
+    var(--rule-line) 0);
+
+  /* Ritmo */
+  --flow-space: var(--space-4);
+  --section-space: clamp(3rem, 6vw, 5.5rem);
+
+  /* Movimiento: seco */
+  --motion-duration: var(--duration-fast);
+  --motion-ease: var(--ease-direct);
+  --motion-press: scale(1);
+  --motion-nudge: 0.375rem;
+}
+
+/* Línea Amarillo del manual: campañas, avisos y bienvenida */
+[data-theme='gym'][data-tone='accent'] {
+  color-scheme: light;
+  --color-bg: var(--brand-yellow);
+  --color-surface: var(--gym-white);
+  --color-text: var(--gym-black);
+  --color-text-secondary: var(--gym-gray);
+  --color-accent: var(--gym-black);
+  --color-on-accent: var(--brand-yellow);
+  --color-detail: var(--gym-black);
+  --color-soft: var(--gym-white);
+  --color-on-soft: var(--gym-black);
+  --color-action-bg: var(--gym-black);
+  --color-action-text: var(--brand-yellow);
+  --color-action-bg-hover: var(--gym-gray);
+  --color-action-text-hover: var(--gym-white);
+  --color-border: var(--gym-black);
+  --color-divider: var(--gym-black);
+  --color-focus: var(--gym-black);
+  --rule-line: var(--gym-black);
+  --rule-accent: var(--gym-white);
+}
+
+/* Fondo blanco: papelería, documentos y tramos de lectura */
+[data-theme='gym'][data-tone='light'] {
+  color-scheme: light;
+  --color-bg: var(--gym-white);
+  --color-surface: var(--brand-yellow);
+  --color-text: var(--gym-black);
+  --color-text-secondary: var(--gym-gray);
+  --color-accent: var(--brand-yellow);
+  --color-on-accent: var(--gym-black);
+  --color-detail: var(--gym-black);
+  --color-soft: var(--brand-yellow);
+  --color-on-soft: var(--gym-black);
+  --color-action-bg: var(--gym-black);
+  --color-action-text: var(--gym-white);
+  --color-action-bg-hover: var(--gym-gray);
+  --color-action-text-hover: var(--gym-white);
+  --color-border: var(--gym-black);
+  --color-divider: var(--gym-black);
+  --color-focus: var(--gym-black);
+  --rule-line: var(--gym-black);
+  --rule-accent: var(--brand-yellow);
+}

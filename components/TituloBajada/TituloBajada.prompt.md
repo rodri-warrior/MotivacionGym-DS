@@ -1,6 +1,6 @@
 # MG / Componente / Título y bajada
 
-Bloque principal de mensaje: antetítulo opcional, título en Bebas Neue y bajada en Barlow Condensed.
+Bloque principal de mensaje: antetítulo opcional, título y bajada en la letra de la marca.
 
 **Variantes:** Tamaños display-xl, -l, -m, -s · Con o sin antetítulo · Bajada condensada o bajada en cuerpo.
 

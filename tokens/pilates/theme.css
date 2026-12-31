@@ -1,0 +1,149 @@
+/*
+ * NIVELES 2 Y 3 · Tema Motivación Pilates (paleta "Carbón y arena").
+ * Define los mismos roles que el tema Gym, con sus propios valores.
+ */
+[data-theme='pilates'] {
+  color-scheme: light;
+
+  /* Color */
+  --color-bg: var(--pilates-sand);
+  --color-surface: var(--pilates-white);
+  --color-text: var(--pilates-black);
+  --color-text-secondary: var(--pilates-black);
+  --color-accent: var(--brand-yellow);
+  --color-on-accent: var(--pilates-black);
+  --color-detail: var(--pilates-rose);
+  --color-soft: var(--pilates-blush);
+  --color-on-soft: var(--pilates-black);
+  --color-deep: var(--pilates-cocoa);
+  --color-on-deep: var(--pilates-white);
+  --color-action-bg: var(--pilates-black);
+  --color-action-text: var(--pilates-white);
+  --color-action-bg-hover: var(--pilates-cocoa);
+  --color-action-text-hover: var(--pilates-white);
+  --color-border: var(--pilates-cocoa);
+  --color-divider: var(--pilates-blush);
+  --color-focus: var(--pilates-cocoa);
+
+  /* Tipografía */
+  --font-display: var(--font-pilates-display);
+  --font-body: var(--font-pilates-body);
+  --font-data: var(--font-pilates-body);
+
+  --title-case: none;
+  --title-leading: 1.06;
+  --title-tracking: -0.012em;
+  --title-word-space: 0.08em;
+  --title-hero: clamp(3rem, 7.6vw, 7rem);
+  --title-1: clamp(2.375rem, 4.6vw, 4.25rem);
+  --title-2: clamp(1.75rem, 2.8vw, 2.5rem);
+  --title-3: 1.75rem;
+
+  --body-size: 1.0625rem;
+  --body-lead: clamp(1.125rem, 1.4vw, 1.3125rem);
+  --lead-weight: var(--weight-regular);
+  --lead-family: var(--font-pilates-body);
+
+  --label-case: none;
+  --label-size: 1rem;
+  --label-weight: var(--weight-semibold);
+  --label-tracking: 0em;
+  --data-size: 1.0625rem;
+  --data-weight: var(--weight-semibold);
+
+  /* Forma: curvas continuas y un punto */
+  --brand-angle: var(--angle-none);
+  --radius-button: var(--radius-pill);
+  --radius-badge: var(--radius-pill);
+  --radius-card: var(--radius-lg);
+  --radius-media: var(--radius-lg);
+  --media-arch: 50%;
+
+  /* Componentes */
+  --button-size: 1.0625rem;
+  --button-weight: var(--weight-bold);
+  --button-padding: 1.75rem;
+  --button-stroke: var(--stroke-base);
+  --badge-size: 0.9375rem;
+  --badge-case: none;
+  --badge-tracking: 0em;
+  --card-padding: var(--space-6);
+  --card-media-inset: var(--space-3);
+  --card-rule: 0px;
+  --row-gap: var(--space-2);
+  --row-surface: var(--color-surface);
+  --row-radius: var(--radius-lg);
+  --row-padding: var(--space-4) var(--space-5);
+  --row-divider: 0px;
+  --schedule-rule: 0px;
+  --row-title-size: 1.375rem;
+
+  /* Separador: el punto sol */
+  --rule-line: var(--pilates-black);
+  --rule-accent: var(--brand-yellow);
+  --rule-width: 1rem;
+  --rule-height: 1rem;
+  --rule-radius: var(--radius-pill);
+  --rule-image: linear-gradient(var(--rule-accent), var(--rule-accent));
+
+  /* Ritmo */
+  --flow-space: var(--space-5);
+  --section-space: clamp(4rem, 8vw, 7.5rem);
+
+  /* Movimiento: pausado */
+  --motion-duration: var(--duration-slow);
+  --motion-ease: var(--ease-soft);
+  --motion-press: scale(0.98);
+  --motion-nudge: 0.1875rem;
+}
+
+/* Blanco cálido dominante */
+[data-theme='pilates'][data-tone='light'] {
+  --color-bg: var(--pilates-white);
+  --color-surface: var(--pilates-sand);
+}
+
+/* Rubor: superficies suaves. El rosa no alcanza contraste acá, por eso el detalle va en negro. */
+[data-theme='pilates'][data-tone='soft'] {
+  --color-bg: var(--pilates-blush);
+  --color-detail: var(--pilates-black);
+  --color-soft: var(--pilates-sand);
+  --color-border: var(--pilates-black);
+  --color-divider: var(--pilates-cocoa);
+  --color-focus: var(--pilates-black);
+}
+
+/* Cacao: bloques profundos */
+[data-theme='pilates'][data-tone='deep'] {
+  color-scheme: dark;
+  --color-bg: var(--pilates-cocoa);
+  --color-surface: var(--pilates-black);
+  --color-text: var(--pilates-white);
+  --color-text-secondary: var(--pilates-sand);
+  --color-detail: var(--pilates-sand);
+  --color-deep: var(--pilates-black);
+  --color-action-bg: var(--pilates-sand);
+  --color-action-text: var(--pilates-black);
+  --color-action-bg-hover: var(--pilates-white);
+  --color-action-text-hover: var(--pilates-black);
+  --color-border: var(--pilates-sand);
+  --color-divider: var(--pilates-blush);
+  --color-focus: var(--brand-yellow);
+}
+
+/* Carbón: tema oscuro oficial del Design System de Pilates */
+[data-theme='pilates'][data-tone='dark'] {
+  color-scheme: dark;
+  --color-bg: var(--pilates-black);
+  --color-surface: var(--pilates-cocoa);
+  --color-text: var(--pilates-white);
+  --color-text-secondary: var(--pilates-sand);
+  --color-detail: var(--pilates-blush);
+  --color-action-bg: var(--pilates-sand);
+  --color-action-text: var(--pilates-black);
+  --color-action-bg-hover: var(--pilates-white);
+  --color-action-text-hover: var(--pilates-black);
+  --color-border: var(--pilates-sand);
+  --color-divider: var(--pilates-cocoa);
+  --color-focus: var(--brand-yellow);
+}

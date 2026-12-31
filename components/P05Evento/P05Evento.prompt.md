@@ -1,6 +1,6 @@
 # MG / Plantilla / Evento
 
-Evento o desafío de comunidad. Foto a sangre con velo y panel de datos; en 1:1, foto al costado con barra inclinada.
+Evento o desafío de comunidad. Foto a sangre con velo y panel de datos; en 1:1, foto al costado con franja a 7,5°.
 
 **Objetivo:** Fomentar participación. **Nivel de intensidad:** Campaña.
 
@@ -8,6 +8,6 @@ Evento o desafío de comunidad. Foto a sangre con velo y panel de datos; en 1:1,
 
 **Campos editables:** Título, bajada, fecha, hora, lugar, CTA, foto. Instagram, WhatsApp y dirección se cargan una vez en el Estudio MG.
 
-**Cómo editarla:** Estudio MG → Plantilla “05 · …” → Textos → Descargar PNG. Nombre de archivo: `MG_Plantilla_…_FeedVertical_….png`.
+**Cómo editarla:** Estudio MG → marca → Plantilla “05 · …” → Textos → Descargar PNG. Nombre de archivo: `MG_Plantilla_…_FeedVertical_….png` (Gym) o `MP_…` (Pilates).
 
-**En código:** `MG.render('evento', 'v'|'s'|'h', { linea, datos, conFoto, foto, variante, slide })`
+**En código:** `MG.render('evento', 'v'|'s'|'h', { marca: 'gym'|'pilates', linea, datos, conFoto, foto, variante, slide })`

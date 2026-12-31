@@ -2,7 +2,7 @@
 
 Destaca una información operativa que no se puede pasar por alto.
 
-**Variantes:** Amarillo sobre línea oscura · Negro sobre línea amarilla · Con ícono alerta, info o grupo.
+**Variantes:** Amarillo sobre línea oscura · Negro sobre líneas Amarillo y Blanco · Superficie en Pilates · Con ícono alerta, info o grupo.
 
 **Campos editables:** Ícono, título, texto.
 

@@ -1,0 +1,11 @@
+<!-- @dsCard group="6 · Web" height=1300 -->
+<!doctype html>
+<html lang="es"><head><link rel="stylesheet" href="../../colors_and_type.css"><link rel="stylesheet" href="../../tokens/index.css"><link rel="stylesheet" href="../index.css"><meta charset="utf-8"><title>ComponentesWeb</title>
+<style>html,body{margin:0}body{padding:16px;background:#f8f5f2;color:#1c1917;font-family:Barlow,Arial,sans-serif}.nota{font:500 14px/1.45 Barlow,Arial,sans-serif;color:#34302d;max-width:900px;margin:0 0 12px}.t{font:700 12px/1 'Barlow Condensed',Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#34302d;margin:18px 0 8px}</style></head>
+<body>
+<p class="nota">Clases <code>ds-*</code> para web y pantallas. El mismo HTML cambia de marca con <code>data-theme</code> y de fondo con <code>data-tone</code>.</p><div id="r" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:16px"></div>
+<script>
+var T=[['gym','','Gym · base'],['gym','accent','Gym · accent'],['gym','light','Gym · light'],['pilates','','Pilates · base'],['pilates','light','Pilates · light'],['pilates','soft','Pilates · soft'],['pilates','deep','Pilates · deep'],['pilates','dark','Pilates · dark']];
+document.getElementById('r').innerHTML=T.map(function(t){var p=t[0]==='pilates';return '<div><div class="t" style="margin-top:0">'+t[2]+'</div><section data-theme="'+t[0]+'"'+(t[1]?' data-tone="'+t[1]+'"':'')+' style="padding:28px"><div class="ds-stack"><span class="ds-badge">'+(p?'Clases':'Actividades')+'</span><h2 class="ds-title ds-title--3">'+(p?'Tomate tu tiempo':'Cada día suma')+'</h2><hr class="ds-rule"><p class="ds-body">'+(p?'Movimientos guiados, a tu ritmo.':'Entrená fuerza a tu ritmo.')+'</p><div class="ds-actions"><button class="ds-button ds-button--small">'+(p?'Pedir turno':'Consultar')+'</button><button class="ds-button ds-button--secondary ds-button--small">Ver '+(p?'turnos':'horarios')+'</button></div><ul class="ds-schedule" style="width:100%"><li class="ds-schedule__row"><p class="ds-schedule__day">Lunes</p><p class="ds-schedule__time">[HORARIO]</p></li></ul></div></section></div>'}).join('');
+</script>
+</body></html>

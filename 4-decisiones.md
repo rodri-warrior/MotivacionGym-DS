@@ -1,5 +1,26 @@
 # Decisiones del sistema
 
+## Versión 2
+
+| Tema | Decisión | Estado |
+|---|---|---|
+| Dos marcas en un sistema | La línea define la marca. Mismos componentes, cada marca con su forma | Para aprobación |
+| Neutros | #1C1917 y #F8F5F2 en todo | Aprobado el 25/12 |
+| Logo de Gym en redes | Isotipo en el encabezado, como en las piezas del paquete 2027 | Para aprobación |
+| Logo de Pilates | Punto sol como principal | Propuesto |
+| Línea «Oscuro con franja» | La franja con hashtag pasa a ser el Riel vertical oficial, del mismo ancho | Para aprobación |
+| Línea «Blanco» en Gym | Sale del tono `light` del sistema web | Para aprobación |
+| Escala de Pilates para redes | Títulos al 75-92 % del tamaño de Gym: Cal Sans es más ancha | Propuesto |
+| Líneas recomendadas de Pilates | Arena de base, rubor para avisos, cacao para frases | Propuesto |
+| Íconos en Pilates | No hay. Se usan palabras y el punto sol | Según `docs/marca/05-lenguaje-grafico.md` |
+| Textos iniciales de Pilates | Escritos para este sistema en base a su voz | Para aprobación |
+
+**Falta que Motivación confirme:** «Fuerza con atención» como lema, tercera actividad de Gym y uso de «CrossFit», si Pilates trabaja con Reformer, horarios, contactos, precios y quién aprueba.
+
+## Versión 1
+
+Se conserva como historia. Donde contradiga a la versión 2, vale la 2.
+
 Qué viene del manual provisorio (según lo que resume el brief) y qué propone este sistema. El archivo Markdown del manual no llegó adjunto a la conversación en la que se armó el sistema: si hay especificaciones del manual que no aparecen acá, conviene revisarlas y ajustar.
 
 | Tema | Manual | Propuesta del sistema | Por qué |

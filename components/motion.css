@@ -1,0 +1,24 @@
+/* Movimiento de marca. Gym: corto, lineal y con freno. Pilates: continuo y sin rebote. Los logos nunca se deforman: solo se revelan o se desplazan. */
+:root{--gym-corto:260ms;--gym-medio:420ms;--gym-curva:cubic-bezier(.16,.84,.24,1);--pil-medio:800ms;--pil-largo:1500ms;--pil-curva:cubic-bezier(.45,.05,.25,1)}
+[class*=mv-]{animation-fill-mode:both;animation-delay:var(--d,0ms)}
+.mv-corre{animation-name:mv-corre;animation-duration:var(--gym-medio);animation-timing-function:var(--gym-curva)}
+.mv-corre-der{animation-name:mv-corre-der;animation-duration:var(--gym-medio);animation-timing-function:var(--gym-curva)}
+.mv-sube{animation-name:mv-sube;animation-duration:var(--gym-medio);animation-timing-function:var(--gym-curva)}
+.mv-tramo{transform-origin:0 50%;animation-name:mv-tramo;animation-duration:var(--gym-corto);animation-timing-function:var(--gym-curva)}
+.mv-corte{animation-name:mv-corte;animation-duration:var(--gym-medio);animation-timing-function:var(--gym-curva)}
+.mv-aparece{animation-name:mv-aparece;animation-duration:var(--pil-medio);animation-timing-function:var(--pil-curva)}
+.mv-sol{animation-name:mv-sol;animation-duration:var(--pil-medio);animation-timing-function:var(--pil-curva);transform-box:fill-box;transform-origin:center}
+.mv-cinta{stroke-dasharray:1;animation-name:mv-cinta;animation-duration:var(--pil-largo);animation-timing-function:var(--pil-curva)}
+.mv-fin{animation-name:mv-fin;animation-duration:200ms;animation-timing-function:linear}
+.mv-arco{animation-name:mv-arco;animation-duration:1100ms;animation-timing-function:var(--pil-curva)}
+@keyframes mv-corre{from{transform:translateX(-130%)}to{transform:none}}
+@keyframes mv-corre-der{from{transform:translateX(130%)}to{transform:none}}
+@keyframes mv-sube{from{clip-path:inset(0 -20% 100% -20%);transform:translateY(60%)}to{clip-path:inset(-20% -20% -20% -20%);transform:none}}
+@keyframes mv-tramo{from{clip-path:inset(0 100% 0 -4%)}to{clip-path:inset(0 -4% 0 -4%)}}
+@keyframes mv-corte{from{clip-path:polygon(0 0,0 0,-14% 100%,-14% 100%)}to{clip-path:polygon(0 0,114% 0,100% 100%,-14% 100%)}}
+@keyframes mv-aparece{from{opacity:0;transform:translateY(28px)}to{opacity:1;transform:none}}
+@keyframes mv-sol{from{transform:scale(0)}to{transform:none}}
+@keyframes mv-cinta{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
+@keyframes mv-fin{from{opacity:0}to{opacity:1}}
+@keyframes mv-arco{from{clip-path:inset(100% 0 0 0 round 999px 999px 0 0)}to{clip-path:inset(0 0 0 0 round 999px 999px 0 0)}}
+@media (prefers-reduced-motion:reduce){[class*=mv-]{animation:none!important}}

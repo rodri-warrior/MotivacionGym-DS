@@ -1,6 +1,6 @@
 # MG / Componente / Bloque de propuesta o promoción
 
-Presenta una propuesta comercial: etiqueta inclinada, título de campaña y detalle.
+Presenta una propuesta comercial: etiqueta, título de campaña y detalle.
 
 **Variantes:** Tamaño xl (4:5 y 9:16) · l / m (1:1).
 

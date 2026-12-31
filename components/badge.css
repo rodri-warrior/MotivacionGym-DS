@@ -1,0 +1,31 @@
+/* Etiqueta. Siempre lleva texto: el color solo acompaña. */
+.ds-badge {
+  position: relative;
+  isolation: isolate;
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  padding: var(--space-1) var(--space-4);
+  min-height: 2rem;
+  color: var(--color-on-accent);
+  font-family: var(--font-data);
+  font-weight: var(--weight-bold);
+  font-size: var(--badge-size);
+  line-height: 1.2;
+  letter-spacing: var(--badge-tracking);
+  text-transform: var(--badge-case);
+}
+.ds-badge::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  border: var(--stroke-base) solid var(--color-accent);
+  border-radius: var(--radius-badge);
+  background: var(--color-accent);
+  transform: skewX(calc(var(--brand-angle) * -1));
+}
+.ds-badge--soft { color: var(--color-on-soft); }
+.ds-badge--soft::before { border-color: var(--color-soft); background: var(--color-soft); }
+.ds-badge--outline { color: var(--color-text); }
+.ds-badge--outline::before { border-color: var(--color-border); background: transparent; }
